@@ -1,0 +1,20 @@
+{
+  "file": "the-rumbling.mp4",
+  "bytes": 364051555,
+  "sha256": "3fec51c6afa7f501bbe8ff621c1b05e470a60a61a7716040d1029d479404b612",
+  "width": 1920,
+  "height": 1080,
+  "frames": 2162,
+  "fps": 24,
+  "seconds": 90.083333,
+  "reels": 22,
+  "samples_per_channel": 4324000,
+  "audio_seconds": 90.083333,
+  "audio_rms": [
+    0.2112082988023758,
+    0.21248698234558105
+  ],
+  "audio_peak": 0.8539918661117554,
+  "luma_min_without_fades": 38.143055555555556,
+  "frozen_frames": []
+}

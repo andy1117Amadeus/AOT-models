@@ -1,0 +1,9 @@
+
+codec_name     : h264
+width          : 192
+height         : 108
+avg_frame_rate : 24/1
+duration       : 112.500000
+nb_read_frames : 2700
+
+Master verified

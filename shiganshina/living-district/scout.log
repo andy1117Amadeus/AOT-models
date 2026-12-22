@@ -1,0 +1,75 @@
+00:04.110  blend            | Read blend: "C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\shiganshina\shiganshina-refined.blend"
+base.py:14: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  m=M.new(name);m.diffuse_color=rgb;m.use_nodes=True
+base.py:67: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  m.diffuse_color=c;m.use_nodes=True
+retired Canal 2
+retired Spring  |  limestone terraces and eight jets 1250
+retired Market square 294
+Water and boats 14
+retired Props 2564
+Pedestrians 176 walking instances 16 gaits
+00:16.672  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+00:28.063  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\shiganshina\living-district\scout\temp.png'
+shot 3 frame 0 render 11.27
+00:31.829  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\shiganshina\living-district\scout\temp.png'
+shot 3 frame 111 render 3.77
+00:34.938  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\shiganshina\living-district\scout\temp.png'
+shot 3 frame 222 render 3.1
+00:38.266  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\shiganshina\living-district\scout\temp.png'
+shot 3 frame 333 render 3.31
+00:41.204  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\shiganshina\living-district\scout\temp.png'
+shot 3 frame 443 render 2.93
+00:44.188  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\shiganshina\living-district\scout\temp.png'
+shot 6 frame 0 render 2.97
+00:47.360  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\shiganshina\living-district\scout\temp.png'
+shot 6 frame 87 render 3.16
+00:50.297  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\shiganshina\living-district\scout\temp.png'
+shot 6 frame 174 render 2.9
+00:53.563  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\shiganshina\living-district\scout\temp.png'
+shot 6 frame 261 render 3.26
+00:56.204  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\shiganshina\living-district\scout\temp.png'
+shot 6 frame 347 render 2.64
+00:59.157  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\shiganshina\living-district\scout\temp.png'
+shot 1 frame 0 render 2.95
+01:02.219  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\shiganshina\living-district\scout\temp.png'
+shot 1 frame 87 render 3.05
+01:05.438  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\shiganshina\living-district\scout\temp.png'
+shot 1 frame 174 render 3.2
+01:08.672  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\shiganshina\living-district\scout\temp.png'
+shot 1 frame 261 render 3.22
+01:11.922  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\shiganshina\living-district\scout\temp.png'
+shot 1 frame 347 render 3.23
+01:15.032  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\shiganshina\living-district\scout\temp.png'
+shot 2 frame 0 render 3.09
+01:18.204  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\shiganshina\living-district\scout\temp.png'
+shot 2 frame 75 render 3.17
+01:21.094  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\shiganshina\living-district\scout\temp.png'
+shot 2 frame 150 render 2.89
+01:23.922  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\shiganshina\living-district\scout\temp.png'
+shot 2 frame 225 render 2.81
+01:26.657  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\shiganshina\living-district\scout\temp.png'
+shot 2 frame 299 render 2.74
+01:29.360  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\shiganshina\living-district\scout\temp.png'
+shot 5 frame 0 render 2.68
+01:32.110  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\shiganshina\living-district\scout\temp.png'
+shot 5 frame 99 render 2.74
+01:35.235  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\shiganshina\living-district\scout\temp.png'
+shot 5 frame 198 render 3.13
+01:38.782  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\shiganshina\living-district\scout\temp.png'
+shot 5 frame 297 render 3.52
+01:41.766  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\shiganshina\living-district\scout\temp.png'
+shot 5 frame 395 render 2.98
+01:44.516  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\shiganshina\living-district\scout\temp.png'
+shot 4 frame 0 render 2.73
+01:47.657  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\shiganshina\living-district\scout\temp.png'
+shot 4 frame 99 render 3.13
+01:50.485  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\shiganshina\living-district\scout\temp.png'
+shot 4 frame 198 render 2.82
+01:53.172  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\shiganshina\living-district\scout\temp.png'
+shot 4 frame 297 render 2.68
+01:56.063  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\shiganshina\living-district\scout\temp.png'
+shot 4 frame 395 render 2.88
+Blender 5.2.3 LTS (hash e13b728c6880 built 2026-10-22 01:37:16)
+
+Blender quit

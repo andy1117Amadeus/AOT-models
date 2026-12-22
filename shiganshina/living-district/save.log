@@ -1,0 +1,16 @@
+00:03.797  blend            | Read blend: "C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\shiganshina\shiganshina-refined.blend"
+base.py:14: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  m=M.new(name);m.diffuse_color=rgb;m.use_nodes=True
+base.py:67: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  m.diffuse_color=c;m.use_nodes=True
+retired Canal 2
+retired Spring  |  limestone terraces and eight jets 1250
+retired Market square 294
+Water and boats 14
+retired Props 2564
+Wagon profile [(253, (1.36, -496.0, 0.9583669738769531)), (317, (1.36, -492.25142857142856, 0.9633909301757813)), (381, (1.36, -488.5028571428571, 0.9539228515625)), (445, (1.36, -484.75428571428574, 0.9326597290039063)), (509, (1.36, -481.0057142857143, 0.9074522094726563)), (573, (1.36, -477.25714285714287, 0.886204345703125))]
+Pedestrians 175 walking instances 16 gaits
+Info: Saved as "shiganshina-living.blend"
+Blender 5.2.3 LTS (hash e13b728c6880 built 2026-10-22 01:37:16)
+
+Blender quit

@@ -1,0 +1,21 @@
+00:04.750  blend            | Read blend: "C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\shiganshina\living-district\shiganshina-motion.blend"
+Validated meshes 58 linked libraries 0 unpacked images []
+7-frame peak local displacement Citizen 01 0.3536437749862671
+7-frame peak local displacement Draught horse 02 0.8362946510314941
+7-frame peak local displacement Gravity | eight running jets 0.0765066146850586
+7-frame peak local displacement Basin | crossing ring waves 0.15042054653167725
+7-frame peak local displacement Canal | travelling surface 0.06016254425048828
+7-frame peak local displacement Splash | crowns and rebound 1.0092859268188477
+10s distance Lighter  01 14.20088519586598
+10s distance Lighter  06 12.576557643794494
+10s distance Carrier 02 | route 13.119998436444687
+10s distance Citizen 01 11.25206720384231
+wheel distance 1.6985716485977171
+QA Draught horse 00 True [] ['hidden back-to-back faces: Draught horse 00 (10 pairs) - delete to save tris', 'asset lowest point z=0.9383 (not resting on ground plane z=0)']
+QA Citizen 01 True [] ['Citizen 01: unapplied scale [0.97, 0.97, 0.97]', 'asset lowest point z=0.8572 (not resting on ground plane z=0)']
+QA Wheel | iron tyre True [] ['Wheel | iron tyre: duplicate verts=128 loose verts=0', 'hidden back-to-back faces: Wheel | iron tyre (18 pairs) - delete to save tris', 'asset lowest point z=0.9591 (not resting on ground plane z=0)']
+QA Carrier 00 | coachwork True [] ['hidden back-to-back faces: Carrier 00 | coachwork (32 pairs) - delete to save tris', 'asset lowest point z=1.4326 (not resting on ground plane z=0)']
+QA Helm 00 True [] ['Helm 00: unapplied scale [0.976, 0.976, 0.976]', 'asset lowest point z=-1.206 (not resting on ground plane z=0)']
+Blender 5.2.3 LTS (hash e13b728c6880 built 2026-10-22 01:37:16)
+
+Blender quit

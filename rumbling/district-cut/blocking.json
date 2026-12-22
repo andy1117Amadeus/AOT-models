@@ -1,0 +1,73 @@
+{
+  "54": {
+    "leg_meshes": 168,
+    "highest_sole_m": -13.208
+  },
+  "55": {
+    "leg_meshes": 172,
+    "highest_sole_m": -13.743
+  },
+  "56": {
+    "leg_meshes": 174,
+    "highest_sole_m": -13.177
+  },
+  "57": {
+    "leg_meshes": 176,
+    "highest_sole_m": -13.572
+  },
+  "57.958": {
+    "leg_meshes": 182,
+    "highest_sole_m": -13.31
+  },
+  "60.25": {
+    "soldier_instances": 50,
+    "civilian_instances": 18,
+    "lowest_shoe_offset_m": 0.0
+  },
+  "61": {
+    "soldier_instances": 49,
+    "civilian_instances": 17,
+    "lowest_shoe_offset_m": 0.0
+  },
+  "62.25": {
+    "soldier_instances": 47,
+    "civilian_instances": 13,
+    "lowest_shoe_offset_m": 0.0
+  },
+  "66": {
+    "soldier_instances": 78,
+    "civilian_instances": 88,
+    "lowest_shoe_offset_m": 0.0
+  },
+  "67": {
+    "soldier_instances": 78,
+    "civilian_instances": 89,
+    "lowest_shoe_offset_m": 0.0
+  },
+  "68": {
+    "soldier_instances": 78,
+    "civilian_instances": 89,
+    "lowest_shoe_offset_m": 0.0
+  },
+  "69": {
+    "soldier_instances": 72,
+    "civilian_instances": 88,
+    "lowest_shoe_offset_m": 0.0
+  },
+  "84.75": {
+    "continuous_rows": 12,
+    "submitted_after_culling": 992
+  },
+  "87": {
+    "continuous_rows": 12,
+    "submitted_after_culling": 1246
+  },
+  "89.5": {
+    "continuous_rows": 12,
+    "submitted_after_culling": 1389
+  },
+  "90.04": {
+    "continuous_rows": 12,
+    "submitted_after_culling": 1392
+  }
+}

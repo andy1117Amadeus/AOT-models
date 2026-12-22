@@ -1,0 +1,20 @@
+
+codec_name     : h264
+width          : 1920
+height         : 1080
+avg_frame_rate : 24/1
+start_time     : 0.000000
+duration       : 112.500000
+bit_rate       : 23591937
+nb_frames      : 2700
+
+codec_name     : aac
+sample_rate    : 48000
+channels       : 2
+avg_frame_rate : 0/0
+start_time     : 0.000000
+duration       : 112.500000
+bit_rate       : 313319
+nb_frames      : 5275
+
+Video content matches SHA256=6a3bf821c71fbbd6c59edc2d02ac03f75f5f106d392fb6a57ee757deaa039bc4

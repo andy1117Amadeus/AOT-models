@@ -1,0 +1,13 @@
+00:03.829  blend            | Read blend: "C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\shiganshina\shiganshina-refined.blend"
+New geometry 751 objects 1426074 polygons
+Cameras 27 A | District from the south west
+files 20 [] 0
+Lighter  01 pass True errors 0 [] warnings ['Lighter  01: duplicate verts=2 loose verts=0', 'hidden back-to-back faces: Lighter  01 (8 pairs) - delete to save tris', 'asset lowest point z=-2.75 (not resting on ground plane z=0)'] skipped []
+Southern approach | winding tower pass True errors 0 [] warnings ['hidden back-to-back faces: Southern approach | winding tower (10 pairs) - delete to save tris', 'asset lowest point z=19.3 (not resting on ground plane z=0)'] skipped []
+Stair lantern  |  89 175 pass True errors 0 [] warnings ['hidden back-to-back faces: Stair lantern  |  89 175 (12 pairs) - delete to save tris', 'asset lowest point z=-0.12 (not resting on ground plane z=0)'] skipped []
+Canal gantry  |  118 pass True errors 0 [] warnings ['asset lowest point z=-4.9 (not resting on ground plane z=0)'] skipped []
+Clock dial  |  1 pass True errors 0 [] warnings ['asset lowest point z=14.005 (not resting on ground plane z=0)'] skipped []
+Spring  |  limestone terraces and eight jets pass True errors 0 [] warnings ['Spring  |  limestone terraces and eight jets: duplicate verts=24 loose verts=0', 'hidden back-to-back faces: Spring  |  limestone terraces and eight jets (261 pairs) - delete to save tris', 'asset lowest point z=-0.08 (not resting on ground plane z=0)'] skipped []
+Blender 5.2.3 LTS (hash e13b728c6880 built 2026-10-22 01:37:16)
+
+Blender quit

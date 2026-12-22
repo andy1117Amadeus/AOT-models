@@ -1,0 +1,15 @@
+00:09.937  blend            | Read blend: "C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\model-review\rumbling-review.blend"
+SEA Basin 124248 239.99998474121094
+SEA Fleet 192666 239.99998474121094
+C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\sea-motion.py:225: DeprecationWarning: 'SceneStrip.frame_final_start' is expected to be removed in Blender 6.0
+  print('SHOT',s.name,strip.frame_final_start,strip.frame_final_end,flush=True)
+SHOT 01  |  The basin 1 97
+C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\sea-motion.py:225: DeprecationWarning: 'SceneStrip.frame_final_end' is expected to be removed in Blender 6.0
+  print('SHOT',s.name,strip.frame_final_start,strip.frame_final_end,flush=True)
+SHOT 02  |  Salvo 97 193
+SHOT 03  |  Passage 193 265
+00:16.734  image.write      | ERROR OpenImageIO write failed: Could not open file "C:\Users\Lenovo\.thumbnails\large\blender_28284_c9cee85aae5229530aedd6f61c4f2848.png.png"
+Info: Saved as "offshore.blend"
+Blender 5.2.3 LTS (hash e13b728c6880 built 2026-10-22 01:37:16)
+
+Blender quit

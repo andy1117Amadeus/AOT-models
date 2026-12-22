@@ -1,0 +1,78 @@
+00:03.609  blend            | Read blend: "C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\offshore.blend"
+00:04.578  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\render-offshore.py:20: DeprecationWarning: 'SceneStrip.frame_start' is expected to be removed in Blender 6.0
+  shots=sorted((x for x in master.sequence_editor.strips if x.type=='SCENE'),key=lambda x:x.frame_start)
+C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\render-offshore.py:42: DeprecationWarning: 'SceneStrip.frame_start' is expected to be removed in Blender 6.0
+  num=int(strip.frame_start)+f-1
+CYCLES ['__annotations__', '__doc__', '__firstlineno__', '__module__', '__slots__', '__static_attributes__', 'ao_distance', 'bl_rna', 'bl_system_properties_get', 'is_caustics_caster', 'is_caustics_receiver', 'motion_steps', 'name', 'register', 'rna_type', 'shadow_terminator_geometry_offset', 'shadow_terminator_offset', 'unregister', 'use_camera_cull', 'use_deform_motion', 'use_distance_cull', 'use_motion_blur'] ['__annotations__', '__doc__', '__firstlineno__', '__module__', '__slots__', '__static_attributes__', 'bl_rna', 'bl_system_properties_get', 'emission_sampling', 'name', 'register', 'rna_type', 'unregister', 'use_bump_map_correction', 'volume_interpolation', 'volume_sampling', 'volume_step_rate']
+00:08.437  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\volume-test\render-0145.png'
+FRAME 145 3.86
+Blender 5.2.3 LTS (hash e13b728c6880 built 2026-10-22 01:37:16)
+Update statistics:
+Scene:
+    Total time: 1.622485s
+        device_update                            1.622485s
+Geometry:
+    Total time: 0.000000s
+Light:
+    Total time: 0.000000s
+Object:
+    Total time: 0.000000s
+Image:
+    Total time: 0.000000s
+Background:
+    Total time: 0.000000s
+Bake:
+    Total time: 0.000000s
+Camera:
+    Total time: 0.000000s
+Film:
+    Total time: 0.000000s
+Integrator:
+    Total time: 0.000000s
+OSL:
+    Total time: 0.000000s
+Particles:
+    Total time: 0.000000s
+SVM:
+    Total time: 0.000000s
+Tables:
+    Total time: 0.000000s
+Procedurals:
+    Total time: 0.000000s
+
+Render statistics:
+Mesh statistics:
+  Geometry:
+    Total memory: 6.47M (6,786,233)
+        Fleet | travelling waves         6.22M (6,520,741)
+        Dreadnought                      258.17K (264,364)
+        backgroundlight                  50B (50)
+        Muzzle                           47B (47)
+        Muzzle.001                       47B (47)
+        Muzzle.002                       47B (47)
+        Muzzle.003                       47B (47)
+        Muzzle.004                       47B (47)
+        Muzzle.005                       47B (47)
+        Muzzle.006                       47B (47)
+        Muzzle.007                       47B (47)
+        Muzzle.008                       47B (47)
+        Muzzle.009                       47B (47)
+        Muzzle.010                       47B (47)
+        Muzzle.011                       47B (47)
+        Muzzle.012                       47B (47)
+        Muzzle.013                       47B (47)
+        Muzzle.014                       47B (47)
+        Muzzle.015                       47B (47)
+        Muzzle.016                       47B (47)
+        Muzzle.017                       47B (47)
+        Muzzle.018                       47B (47)
+        Muzzle.019                       47B (47)
+        Key • bone.011                 46B (46)
+        Fill • cool.011                46B (46)
+        Rim.011                          46B (46)
+Image statistics:
+  Total image memory: 0B (0)
+Profiling information not available (only works with CPU rendering)
+
+Blender quit

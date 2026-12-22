@@ -1,0 +1,27 @@
+00:02.203  blend            | Read blend: "C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\offshore.blend"
+C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\check-offshore.py:7: DeprecationWarning: 'SceneStrip.frame_start' is expected to be removed in Blender 6.0
+  strips=sorted(master.sequence_editor.strips,key=lambda x:x.frame_start)
+C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\check-offshore.py:8: DeprecationWarning: 'SceneStrip.frame_start' is expected to be removed in Blender 6.0
+  assert [(s.frame_start,s.frame_duration) for s in strips]==[(1,96),(97,96),(193,72)]
+C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\check-offshore.py:8: DeprecationWarning: 'SceneStrip.frame_duration' is expected to be removed in Blender 6.0
+  assert [(s.frame_start,s.frame_duration) for s in strips]==[(1,96),(97,96),(193,72)]
+CAM 01  |  The basin (-13.0, -330.0, 111.0) (9.0, -287.0, 101.0)
+CAM 02  |  Salvo (-81.0, -91.0, 12.699999809265137) (-63.0, -85.0, 10.5)
+CAM 03  |  Passage (24.0, -79.0, -34.0) (-15.0, -75.0, -36.0)
+VERIFIED 3 cuts 5 swimmers 20 bursts
+00:04.359  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+00:08.156  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\frame-048.png'
+CHECK 48
+00:26.328  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\frame-127.png'
+CHECK 127
+00:49.094  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\frame-150.png'
+CHECK 150
+00:53.578  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\frame-228.png'
+CHECK 228
+00:57.641  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\frame-254.png'
+CHECK 254
+01:22.906  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\frame-100.png'
+CHECK 100
+Blender 5.2.3 LTS (hash e13b728c6880 built 2026-10-22 01:37:16)
+
+Blender quit

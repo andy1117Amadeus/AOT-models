@@ -1,0 +1,537 @@
+00:04.500  blend            | Read blend: "C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\offshore.blend"
+00:05.359  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\render-offshore.py:13: DeprecationWarning: 'SceneStrip.frame_start' is expected to be removed in Blender 6.0
+  shots=sorted(master.sequence_editor.strips,key=lambda x:x.frame_start)
+C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\render-offshore.py:29: DeprecationWarning: 'SceneStrip.frame_start' is expected to be removed in Blender 6.0
+  num=int(strip.frame_start)+f-1
+00:09.422  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 1 4.06
+00:11.109  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 2 5.76
+00:12.328  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 3 6.97
+00:13.531  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 4 8.17
+00:14.781  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 5 9.42
+00:15.937  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 6 10.58
+00:17.156  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 7 11.8
+00:18.453  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 8 13.1
+00:19.641  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 9 14.29
+00:20.812  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 10 15.46
+00:22.094  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 11 16.74
+00:23.203  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 12 17.85
+00:24.359  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 13 19.01
+00:25.516  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 14 20.16
+00:26.797  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 15 21.43
+00:27.891  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 16 22.54
+00:29.031  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 17 23.68
+00:30.172  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 18 24.82
+00:31.422  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 19 26.06
+00:32.609  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 20 27.25
+00:33.875  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 21 28.51
+00:34.969  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 22 29.61
+00:36.094  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 23 30.75
+00:37.250  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 24 31.89
+00:38.406  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 25 33.05
+00:39.531  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 26 34.17
+00:40.719  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 27 35.36
+00:41.937  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 28 36.59
+00:43.078  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 29 37.73
+00:44.281  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 30 38.93
+00:45.516  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 31 40.15
+00:46.719  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 32 41.36
+00:47.891  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 33 42.54
+00:49.062  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 34 43.71
+00:50.281  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 35 44.94
+00:51.859  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 36 46.5
+00:53.531  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 37 48.19
+00:55.250  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 38 49.91
+00:56.906  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 39 51.55
+00:58.562  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 40 53.21
+01:00.594  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 41 55.24
+01:02.203  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 42 56.85
+01:03.984  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 43 58.63
+01:05.859  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 44 60.51
+01:07.437  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 45 62.08
+01:08.844  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 46 63.49
+01:10.672  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 47 65.32
+01:12.109  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 48 66.76
+01:13.406  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 49 68.06
+01:14.547  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 50 69.2
+01:15.719  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 51 70.36
+01:16.937  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 52 71.59
+01:18.203  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 53 72.85
+01:19.359  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 54 74.01
+01:20.531  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 55 75.18
+01:21.656  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 56 76.31
+01:22.953  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 57 77.6
+01:24.203  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 58 78.86
+01:25.437  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 59 80.09
+01:26.719  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 60 81.38
+01:27.891  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 61 82.53
+01:29.016  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 62 83.66
+01:30.156  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 63 84.81
+01:31.375  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 64 86.02
+01:32.578  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 65 87.23
+01:33.703  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 66 88.35
+01:34.828  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 67 89.47
+01:35.969  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 68 90.61
+01:37.062  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 69 91.71
+01:38.203  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 70 92.85
+01:39.391  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 71 94.03
+01:40.734  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 72 95.38
+01:41.984  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 73 96.63
+01:43.219  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 74 97.87
+01:44.391  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 75 99.05
+01:45.578  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 76 100.23
+01:46.891  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 77 101.54
+01:47.984  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 78 102.63
+01:49.156  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 79 103.81
+01:50.391  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 80 105.04
+01:51.859  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 81 106.5
+01:53.203  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 82 107.85
+01:54.328  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 83 108.98
+01:55.516  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 84 110.16
+01:56.719  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 85 111.37
+01:57.969  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 86 112.61
+01:59.187  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 87 113.83
+02:00.437  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 88 115.09
+02:01.781  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 89 116.43
+02:03.031  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 90 117.68
+02:04.281  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 91 118.93
+02:05.750  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 92 120.4
+02:07.016  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 93 121.67
+02:08.312  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 94 122.96
+02:09.594  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 95 124.23
+02:10.812  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 96 125.46
+02:30.766  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 97 145.42
+02:43.641  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 98 158.28
+02:59.672  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 99 174.31
+03:18.078  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 100 192.72
+03:38.250  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 101 212.89
+03:55.734  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 102 230.38
+04:14.641  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 103 249.28
+04:38.250  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 104 272.9
+04:55.812  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 105 290.47
+05:14.406  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 106 309.06
+05:31.328  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 107 325.97
+05:44.219  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 108 338.86
+05:56.672  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 109 351.31
+06:06.422  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 110 361.07
+06:13.234  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 111 367.88
+06:21.375  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 112 376.01
+06:29.141  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 113 383.79
+06:36.922  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 114 391.56
+06:44.641  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 115 399.29
+06:52.625  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 116 407.26
+07:07.578  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 117 422.22
+07:31.469  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 118 446.13
+07:49.187  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 119 463.83
+08:06.406  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 120 481.06
+08:24.578  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 121 499.22
+08:43.078  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 122 517.73
+08:58.219  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 123 532.87
+09:13.094  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 124 547.75
+09:28.250  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 125 562.9
+09:44.641  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 126 579.28
+10:00.578  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 127 595.23
+10:17.797  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 128 612.44
+10:33.734  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 129 628.37
+10:50.781  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 130 645.43
+11:06.953  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 131 661.6
+11:24.719  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 132 679.37
+11:42.016  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 133 696.66
+11:59.406  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 134 714.06
+12:22.031  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 135 736.69
+12:44.328  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 136 758.98
+13:02.000  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 137 776.65
+13:18.781  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 138 793.44
+13:37.203  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 139 811.85
+13:58.109  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 140 832.76
+14:15.672  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 141 850.31
+14:32.891  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 142 867.54
+14:50.766  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 143 885.42
+15:08.531  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 144 903.18
+15:26.609  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 145 921.26
+15:44.531  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 146 939.18
+16:02.516  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 147 957.16
+16:26.594  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 148 981.24
+16:48.031  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 149 1002.67
+17:09.109  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 150 1023.76
+17:20.672  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 151 1035.33
+17:30.812  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 152 1045.46
+17:40.641  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 153 1055.29
+17:50.516  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 154 1065.16
+18:00.344  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 155 1074.99
+18:10.172  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 156 1084.82
+18:20.062  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 157 1094.71
+18:30.297  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 158 1104.94
+18:40.531  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 159 1115.18
+18:50.375  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 160 1125.02
+19:00.516  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 161 1135.16
+19:10.750  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 162 1145.4
+19:20.969  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 163 1155.61
+19:30.812  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 164 1165.47
+19:40.641  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 165 1175.3
+19:50.422  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 166 1185.07
+20:00.281  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 167 1194.93
+20:10.187  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 168 1204.83
+20:20.297  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 169 1214.94
+20:30.984  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 170 1225.63
+20:41.469  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 171 1236.13
+20:51.719  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 172 1246.36
+21:01.891  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 173 1256.53
+21:11.937  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 174 1266.59
+21:22.094  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 175 1276.74
+21:32.344  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 176 1287.0
+21:42.578  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 177 1297.22
+21:52.812  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 178 1307.45
+22:02.953  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 179 1317.59
+22:13.094  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 180 1327.75
+22:23.328  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 181 1337.97
+22:33.625  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 182 1348.27
+22:43.750  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 183 1358.4
+22:54.016  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 184 1368.66
+23:04.094  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 185 1378.74
+23:14.266  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 186 1388.92
+23:24.625  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 187 1399.28
+23:35.172  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 188 1409.81
+23:45.609  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 189 1420.25
+23:56.750  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 190 1431.4
+24:08.281  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 191 1442.94
+24:19.062  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 192 1453.7
+24:21.234  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 193 1455.88
+24:22.797  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 194 1457.43
+24:24.422  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 195 1459.07
+24:25.984  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 196 1460.63
+24:27.609  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 197 1462.26
+24:29.141  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 198 1463.78
+24:30.687  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 199 1465.33
+24:32.234  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 200 1466.89
+24:33.859  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 201 1468.5
+24:35.391  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 202 1470.05
+24:36.984  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 203 1471.63
+24:38.500  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 204 1473.14
+24:40.031  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 205 1474.67
+24:41.531  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 206 1476.19
+24:43.109  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 207 1477.75
+24:44.656  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 208 1479.3
+24:46.187  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 209 1480.83
+24:47.844  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 210 1482.48
+24:49.344  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 211 1484.0
+24:50.875  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 212 1485.51
+24:52.406  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 213 1487.05
+24:53.906  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 214 1488.54
+24:55.391  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 215 1490.04
+24:56.875  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 216 1491.51
+24:58.469  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 217 1493.11
+24:59.937  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 218 1494.58
+25:01.422  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 219 1496.07
+25:02.906  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 220 1497.55
+25:04.391  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 221 1499.03
+25:05.859  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 222 1500.51
+25:07.344  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 223 1501.99
+25:08.844  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 224 1503.48
+25:10.406  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 225 1505.05
+25:11.969  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 226 1506.61
+25:13.516  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 227 1508.17
+25:15.078  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 228 1509.71
+25:16.594  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 229 1511.24
+25:18.141  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 230 1512.79
+25:19.750  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 231 1514.4
+25:21.281  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 232 1515.94
+25:22.828  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 233 1517.47
+25:24.391  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 234 1519.05
+25:26.016  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 235 1520.66
+25:27.734  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 236 1522.39
+25:29.516  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 237 1524.17
+25:31.250  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 238 1525.89
+25:32.906  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 239 1527.54
+25:34.797  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 240 1529.44
+25:37.922  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 241 1532.57
+25:40.969  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 242 1535.62
+25:43.859  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 243 1538.5
+25:46.703  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 244 1541.36
+25:49.547  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 245 1544.2
+25:52.406  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 246 1547.06
+25:55.453  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 247 1550.1
+25:58.719  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 248 1553.36
+26:02.344  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 249 1556.99
+26:06.172  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 250 1560.82
+26:09.937  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 251 1564.58
+26:13.891  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 252 1568.53
+26:17.641  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 253 1572.3
+26:22.062  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 254 1576.7
+26:28.156  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 255 1582.81
+26:33.141  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 256 1587.78
+26:37.391  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 257 1592.04
+26:41.812  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 258 1596.46
+26:46.469  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 259 1601.12
+26:51.516  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 260 1606.17
+26:56.312  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 261 1610.95
+27:00.672  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 262 1615.32
+27:05.047  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 263 1619.69
+27:09.359  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\motion\preview\working.png'
+FRAME 264 1624.01
+Blender 5.2.3 LTS (hash e13b728c6880 built 2026-10-22 01:37:16)
+
+Blender quit

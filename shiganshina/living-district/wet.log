@@ -1,0 +1,45 @@
+00:01.937  blend            | Read blend: "C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\shiganshina\shiganshina-refined.blend"
+base.py:14: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  m=M.new(name);m.diffuse_color=rgb;m.use_nodes=True
+base.py:67: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  m.diffuse_color=c;m.use_nodes=True
+retired Canal 2
+retired Spring  |  limestone terraces and eight jets 1250
+retired Market square 294
+Water and boats 14
+00:06.062  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+00:13.593  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\shiganshina\living-district\wet\temp.png'
+shot 4 frame 0 render 7.49
+00:15.750  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\shiganshina\living-district\wet\temp.png'
+shot 4 frame 26 render 2.16
+00:17.812  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\shiganshina\living-district\wet\temp.png'
+shot 4 frame 64 render 2.05
+00:19.828  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\shiganshina\living-district\wet\temp.png'
+shot 4 frame 105 render 2.01
+00:21.750  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\shiganshina\living-district\wet\temp.png'
+shot 4 frame 140 render 1.92
+00:23.640  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\shiganshina\living-district\wet\temp.png'
+shot 4 frame 199 render 1.89
+00:25.515  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\shiganshina\living-district\wet\temp.png'
+shot 4 frame 300 render 1.85
+00:27.281  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\shiganshina\living-district\wet\temp.png'
+shot 4 frame 395 render 1.77
+00:29.156  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\shiganshina\living-district\wet\temp.png'
+shot 6 frame 0 render 1.87
+00:31.015  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\shiganshina\living-district\wet\temp.png'
+shot 6 frame 41 render 1.87
+00:32.922  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\shiganshina\living-district\wet\temp.png'
+shot 6 frame 69 render 1.89
+00:34.828  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\shiganshina\living-district\wet\temp.png'
+shot 6 frame 85 render 1.91
+00:36.765  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\shiganshina\living-district\wet\temp.png'
+shot 6 frame 116 render 1.93
+00:38.656  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\shiganshina\living-district\wet\temp.png'
+shot 6 frame 158 render 1.89
+00:40.484  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\shiganshina\living-district\wet\temp.png'
+shot 6 frame 193 render 1.83
+00:42.328  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\shiganshina\living-district\wet\temp.png'
+shot 6 frame 301 render 1.82
+Blender 5.2.3 LTS (hash e13b728c6880 built 2026-10-22 01:37:16)
+
+Blender quit

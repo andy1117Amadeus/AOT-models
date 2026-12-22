@@ -1,0 +1,46 @@
+00:02.266  blend            | Read blend: "C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\geometry.blend"
+00:03.953  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+Device GPU
+00:08.156  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\paths.png'
+FRAME paths
+00:10.391  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\founder.png'
+FRAME founder
+00:12.703  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\profile.png'
+FRAME profile
+00:15.078  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\rear.png'
+FRAME rear
+00:18.047  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\suspension.png'
+FRAME suspension
+00:21.078  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\wall.png'
+FRAME wall
+00:25.500  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\anatomy.png'
+FRAME anatomy
+00:28.641  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\front.png'
+FRAME front
+<string>:12: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+<string>:43: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+<string>:4: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+<string>:21: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+00:35.672  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\basin.png'
+FRAME basin
+00:38.313  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\street.png'
+FRAME street
+01:08.110  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\scale.png'
+FRAME scale
+01:26.547  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\arrival.png'
+FRAME arrival
+01:41.313  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\broadside.png'
+FRAME broadside
+01:56.516  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\breakers.png'
+FRAME breakers
+02:01.313  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\crimson.png'
+FRAME crimson
+02:04.953  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\mask.png'
+FRAME mask
+02:09.563  render           | Saved: 'C:\Users\Lenovo\Desktop\Cross-Harness WorkSpace\agents\chatgpt\rumbling\passage.png'
+FRAME passage
+02:09.844  image.write      | ERROR OpenImageIO write failed: Could not open file "C:\Users\Lenovo\.thumbnails\large\blender_30052_d1bfd27cd3cf928e898e98eebb7ccbc4.png.png"
+Info: Saved as "rumbling-review.blend"
+Blender 5.2.3 LTS (hash e13b728c6880 built 2026-10-22 01:37:16)
+
+Blender quit
